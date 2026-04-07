@@ -1,21 +1,52 @@
-# Next.js template
+# Parking Frontend (Operator Console)
 
-This is a Next.js template with shadcn/ui.
+Frontend for booth attendants to operate vehicle entry and exit for parking locations.
 
-## Adding components
+## Quick Start
 
-To add components to your app, run the following command:
+1. Install dependencies.
 
 ```bash
-npx shadcn@latest add button
+npm install
 ```
 
-This will place the ui components in the `components` directory.
+2. Configure API base URL.
 
-## Using components
+Create `.env.local` in this folder with:
 
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
+```env
+NEXT_PUBLIC_API_BASE_URL=http://127.0.0.1:8000
 ```
+
+3. Run development server.
+
+```bash
+npm run dev
+```
+
+4. Open the app in browser.
+
+```text
+http://localhost:3000
+```
+
+## Build Validation
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Operator Usage Guide
+
+For booth staff instructions, see:
+
+- [OPERATOR_GUIDE.md](OPERATOR_GUIDE.md)
+
+## Main Routes
+
+- `/login`
+- `/dashboard`
+- `/dashboard/exit-history`
+- `/dashboard/active-users`
